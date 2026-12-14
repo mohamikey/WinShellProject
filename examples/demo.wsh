@@ -1,0 +1,5 @@
+# WinShell sample script
+ echo Script started
+ echo Current directory: $(pwd)
+ echo Current user: $(whoami)
+ echo Script finished

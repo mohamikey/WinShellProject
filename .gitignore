@@ -1,0 +1,37 @@
+*.exe
+test_output.txt
+
+# Build artifacts (C / Windows)
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.pdb
+*.ilk
+*.exp
+build/
+bin/
+obj/
+Debug/
+Release/
+
+# Secrets / environment
+.env
+.env.*
+
+# Python (if any helper scripts are added)
+__pycache__/
+venv/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE folders
+.vscode/
+.idea/
+*.swp
